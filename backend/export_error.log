@@ -1,0 +1,8 @@
+PDF Export Error: a bytes-like object is required, not 'str'
+Traceback (most recent call last):
+  File "/home/neosoft/Desktop/Finance_dashboard/backend/apps/reports/views.py", line 281, in get
+    desc = escape(t.description or '')
+  File "/usr/lib/python3.10/xml/sax/saxutils.py", line 27, in escape
+    data = data.replace("&", "&amp;")
+TypeError: a bytes-like object is required, not 'str'
+
